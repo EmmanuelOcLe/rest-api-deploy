@@ -1,0 +1,30 @@
+### Recuperar todas las peliculas
+GET http://localhost/movies
+
+### Recuperar un pelicula por id
+GET http://localhost/movies/1
+
+### Recuperar todas las peliculas por un genero
+GET http://localhost/movies?genre=Action
+
+### Crear una pelicula con POST
+POST http://localhost/movies
+Content-Type: application/json
+
+{
+  "title": "The godfather",
+  "year": 1975,
+  "director": "Francis Ford Coppola",
+  "duration": 175,
+  "poster": "http://img.fruugo.com/product/4/49/14441494_max.jpg",
+  "genre": ["Drama", "Crime"],
+  "rate": 3.2
+}
+
+### Actualizar solo una parte de una pelicula
+PATCH http://localhost/movies/8fb17ae1-bdfe-45e5-a871-4772d7e526b8
+Content-Type: application/json
+
+{
+  "title": "Hi"
+}
